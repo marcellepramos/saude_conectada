@@ -117,14 +117,13 @@ https://github.com/user-attachments/assets/db539e34-3884-452f-b0c5-8b7e3c542617
 
 Usei o **Claude (Anthropic)** como parceiro de desenvolvimento, em um fluxo de **engenharia de prompt**: eu definia o problema, as restrições e os critérios, a IA propunha e escrevia código, e eu validava, testava e corrigia.
 
-**Onde a IA ajudou:** análise de viabilidade em 4 dias, proposta de arquitetura, escrita do código PHP, testes automáticos, revisão de segurança e orientação passo a passo na hospedagem.
+**Onde a IA ajudou:** análise de viabilidade em 4 dias, proposta de arquitetura, escrita do código PHP, testes automáticos e revisão de segurança.
 
 **O que foi decisão minha:**
 - **Cortar o escopo** da proposta conceitual para um MVP da Fase 1 e **preferir fila de espera a chamada ativa** (mais simples e demonstrável).
 - Exigir **limite de tentativas de login** e outras proteções desde o início.
 - Usar **somente dados fictícios**, com aviso e confirmação no formulário.
-- **Identificação única sem cartão**: percebi, ao testar, que o código `SC-1001` sozinho não identificava ninguém e que uma pessoa inconsciente não acessa o celular. Defini que a identificação deveria usar CPF e, sem documento, informações além de nome e data de nascimento por causa de homônimos, o que levou ao nome da mãe.
-- Montar o **portfólio** na raiz do domínio, com o projeto em uma aba de projetos.
+- **Identificação única sem cartão SUS**: percebi, ao testar, que o código `SC-1001` sozinho não identificava ninguém e que uma pessoa inconsciente não acessa o celular. Defini que a identificação deveria usar CPF e, sem documento, informações além de nome e data de nascimento por causa de homônimos, o que levou ao nome da mãe.
 
 **Como validei o resultado:** rodei os testes automáticos, testei o fluxo completo em celular e computador no site publicado (QR, fila, chamada, resumo, auditoria, bloqueio de login), encontrei e pedi a correção de um erro de formatação no celular (checkbox) e conferi o certificado HTTPS. A IA não decide condutas clínicas: o sistema só organiza informações, e a classificação de risco é sempre do profissional.
 
