@@ -109,7 +109,9 @@ php tests/run.php
 
 Indicadores previstos para o piloto: tempo de cadastro, completude dos dados, acessos bem-sucedidos ao histórico, satisfação de pacientes e profissionais e incidentes de segurança. Integrações com RNDS, SAMU, Bombeiros e hospitais dependem de credenciamento, validação técnica, governança e acordos institucionais; **não** estão implementadas nem aprovadas.
 
-https://github.com/user-attachments/assets/2a29b557-e1fa-4d1c-a13d-e405df286da1
+
+https://github.com/user-attachments/assets/db539e34-3884-452f-b0c5-8b7e3c542617
+
 
 ## Como usei IA
 
