@@ -22,13 +22,13 @@ Uma plataforma de pré-triagem e informação clínica de emergência:
 | **Paciente** | Escaneia o QR Code da unidade, envia a pré-triagem (com CPF fictício e nome da mãe) e acompanha a **própria** posição na fila (sem ver dados de outras pessoas). Pode gerar um cartão de emergência com QR, opcional. |
 | **Todos (saúde pública)** | Na tela de pré-triagem e na fila, um carrossel com **3 informativos** do Ministério da Saúde (mpox, dengue e covid-19) com sintomas, sinais de alarme e prevenção, para informar quem espera. Funciona sem JavaScript e respeita a opção de menos movimento. |
 | **Enfermagem** | Vê a fila, registra sinais vitais, **escolhe** a classificação de risco e chama o paciente para o consultório. |
-| **Profissional (emergência)** | **Identifica o paciente sem cartão e sem celular** (veja abaixo) e abre o **resumo clínico** (alergias, condições, medicamentos, contato de emergência) informando o motivo; o acesso fica na **auditoria**. |
+| **Profissional (emergência)** | **Identifica o paciente sem cartão do SUS e sem celular** (veja abaixo) e abre o **resumo clínico** (alergias, condições, medicamentos, contato de emergência) informando o motivo; o acesso fica na **auditoria**. |
 
 **O que o sistema não faz:** não diagnostica, não recomenda medicamentos, não define condutas e não decide a classificação de risco (isso é sempre do profissional).
 
 ## Como o paciente é identificado (inclusive inconsciente)
 
-Uma pessoa desmaiada não consegue mostrar um cartão nem desbloquear o celular. Por isso o sistema não depende de QR para identificar:
+Uma pessoa, já cadastrada, desmaiada não consegue mostrar um cartão do SUS nem desbloquear o celular. Por isso o sistema não depende de QR para identificar:
 
 1. **CPF (caminho principal):** é único por pessoa. Vem do documento encontrado com o paciente ou é informado por um acompanhante.
 2. **Sem documento:** **nome + data de nascimento + nome da mãe**. O nome da mãe separa homônimos com a mesma data de nascimento (a busca ignora acentos e maiúsculas).
