@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/2a29b557-e1fa-4d1c-a13d-e405df286da1
-
 # Saúde Conectada
 
 > Protótipo criado para o **1º Hackathon Tech Girls** (tema: Saúde Pública).
@@ -110,6 +108,8 @@ php tests/run.php
 | **4 – Expansão** | Novas unidades e possível integração com a **RNDS** (HL7 FHIR R4), conforme requisitos e parcerias |
 
 Indicadores previstos para o piloto: tempo de cadastro, completude dos dados, acessos bem-sucedidos ao histórico, satisfação de pacientes e profissionais e incidentes de segurança. Integrações com RNDS, SAMU, Bombeiros e hospitais dependem de credenciamento, validação técnica, governança e acordos institucionais; **não** estão implementadas nem aprovadas.
+
+https://github.com/user-attachments/assets/2a29b557-e1fa-4d1c-a13d-e405df286da1
 
 ## Como usei IA
 
