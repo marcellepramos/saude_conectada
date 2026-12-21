@@ -1,0 +1,3 @@
+dados/*.sqlite
+dados/*.sqlite-journal
+*.zip
