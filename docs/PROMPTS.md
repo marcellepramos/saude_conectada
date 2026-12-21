@@ -8,8 +8,8 @@ Resumo dos principais pedidos feitos à IA (Claude) e do que cada um produziu. S
 | 2 | Perguntei se uma **fila de espera** seria mais simples que um **chamado** ao paciente. | Comparar alternativas antes de construir. | Fila com posição e atualização automática; a "chamada" ficou simulada. |
 | 3 | Pedi uma **arquitetura** simples e perguntei como seria o teste, já que a hospedagem não tinha MySQL nem Python. | Informar as **restrições reais** do ambiente. | Troca para **PHP + SQLite**; plano de testes automáticos e manuais. |
 | 4 | Pedi um projeto com requisitos de segurança: limite de tentativas de login, proteção contra os ataques mais comuns, auditoria e dados fictícios. | Colocar **segurança como requisito**, não como complemento. | Código com hash de senha, bloqueio de login, CSRF, escape de saída, auditoria e avisos. Rodei os testes e conferi cada proteção. |
-| 6 | Testei no celular e relatei o que estava errado: checkbox desformatado e QR apontando para o endereço errado. | Testar em **dispositivo real** e reportar com precisão. | Correção do layout e novo QR. |
-| 7 | Questionei: o código SC-1001 sozinho não identifica o paciente. A pessoa desmaiada não acessa o celular, e podem existir homônimos com a mesma data de nascimento. | Aplicar **conhecimento do domínio** e raciocínio sobre o caso real. | Identificação por **CPF (hash)**, busca por **nome + nascimento + nome da mãe**, recusa de CPF válido (regra do hackathon) e migração do banco. |
+| 5 | Testei no celular e relatei o que estava errado: checkbox desformatado e QR apontando para o endereço errado. | Testar em **dispositivo real** e reportar com precisão. | Correção do layout e novo QR. |
+| 6 | Questionei: o código SC-1001 sozinho não identifica o paciente. A pessoa desmaiada não acessa o celular, e podem existir homônimos com a mesma data de nascimento. | Aplicar **conhecimento do domínio** e raciocínio sobre o caso real. | Identificação por **CPF (hash)**, busca por **nome + nascimento + nome da mãe**, recusa de CPF válido (regra do hackathon) e migração do banco. |
 
 ## Princípios que segui
 
